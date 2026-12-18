@@ -1,0 +1,139 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Header Style */
+h1 {
+    text-align: center;
+    color: #0056b3;
+    margin-top: 20px;
+}
+
+/* Input and Button Styles */
+input[type="text"] {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    background-color: #0056b3;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: #004494;
+}
+
+/* Output Container Style */
+#output {
+    margin-top: 20px;
+    padding: 16px;
+    background-color: #e9ecef;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    overflow-x: auto;          /* lets the table scroll on narrow screens */
+    text-align: center;        /* centres any plain <p> messages */
+}
+
+/* Result Table Style */
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    background-color: #fff;
+    font-size: 15px;
+}
+
+.result-table th,
+.result-table td {
+    border: 1px solid #999;
+    padding: 10px 12px;
+    text-align: center;        /* numeric fields read better centred */
+    white-space: nowrap;
+}
+
+.result-table td:nth-child(2) {
+    text-align: left;          /* student name left-aligned */
+    white-space: normal;
+}
+
+.result-table thead th {
+    background-color: #0056b3;
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.result-table tbody tr:nth-child(even) {
+    background-color: #f7f7f7;
+}
+
+.result-table tbody tr:hover {
+    background-color: #eef4fb;
+}
+
+/* Examiner Footer (inside the table) */
+.result-table tfoot .examiner-cell {
+    text-align: right;
+    border-top: 2px solid #0056b3;
+    background-color: #fff;
+    padding-top: 12px;
+    line-height: 1.6;
+    white-space: normal;
+}
+
+.result-table tfoot .examiner-cell strong {
+    color: #0056b3;
+    font-size: 15px;
+}
+
+/* Plain-text messages inside #output */
+#output p {
+    margin: 8px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    input[type="text"],
+    button {
+        width: 90%;
+    }
+
+    #output {
+        width: 92%;
+        max-width: none;
+        padding: 10px;
+    }
+
+    .result-table {
+        font-size: 13px;
+    }
+
+    .result-table th,
+    .result-table td {
+        padding: 8px 6px;
+    }
+}
